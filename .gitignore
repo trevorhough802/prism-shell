@@ -1,0 +1,10 @@
+# Rust build output
+target/
+*.pdb
+
+# Built program (dist/themes holds real theme files, so dist/ itself is kept)
+*.exe
+
+# Logs and local secrets
+*.log
+.env
